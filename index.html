@@ -70,10 +70,10 @@ main[data-v="swipe"],main[data-v="gallery"]{max-width:1120px}
 <body>
 <main>
   <h1>VALUES PICK</h1>
-  <p class="sub" id="sub">Выбирай из пары и оставь лучшее</p>
+  <p class="sub" id="sub">Поиск тех самых своих ценностей</p>
 
   <section id="upload" class="box">
-    <p style="margin:0 0 14px">Тебе покажут пары карточек с ценностями. В каждой паре выбирай ту, что ближе, пока не останется 10 главных.</p>
+    <p style="margin:0 0 14px">В каждой паре выбери ту ценность, что тебе сейчас ближе и на которой хочется сфокусироваться, пока не останется 10 карточек</p>
     <p style="margin:0 0 8px">Если сложно выбрать, спроси себя:</p>
     <ul class="qs" id="qs0"></ul>
     <button class="btn acc" id="startDef" style="width:100%;font-size:13px;padding:18px 10px">▶ Начать<br><br>47 карточек ценностей</button>
@@ -110,7 +110,7 @@ const $=s=>document.querySelector(s);
 let deck=[],kept=[],round=1,startTotal=0,hist=[],busy=false,saved=[],mode='grid',lbi=0,confirmReset=false;
 
 function view(v){['upload','swipe','gallery'].forEach(n=>$('#'+n).hidden=n!==v);$('main').dataset.v=v;
-  $('#sub').textContent=v==='gallery'?'Твоя десятка':v==='swipe'?'Что ближе?':'Выбирай из пары и оставь лучшее'}
+  $('#sub').textContent=v==='gallery'?'Твоя десятка':v==='swipe'?'Что ближе?':'Поиск тех самых своих ценностей'}
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 /* ---------- start ---------- */
